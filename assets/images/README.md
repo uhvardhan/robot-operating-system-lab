@@ -8,5 +8,5 @@ The emblem's natural aspect ratio is 120:81 — size it by width and leave `heig
 Instructor photos go here too — set `instructors[].photo` in `_data/course.yml` to
 `/assets/images/your-photo.jpg`. A square crop works best; it is shown as a circle.
 
-`avatar-njs.svg` is an initials badge for N. Jaya Sri. Once her photo is here, point her
-`photo` in `_data/course.yml` at it; the badge can then be deleted.
+`n-jaya-sri.jpg` is a square crop of N. Jaya Sri's photo on her VNR VJIET faculty page.
+`avatar-njs.svg`, the initials badge it replaced, is no longer used and can be deleted.

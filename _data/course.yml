@@ -46,15 +46,15 @@ prerequisites: ""   # not in the syllabus; the row is hidden while this is blank
 # `role` renders under the name only when it is non-empty. With more than one
 # name, the home page heading reads "Instructors".
 instructors:
+  - name: "N. Jaya Sri"
+    role: ""
+    url: "https://www.vnrvjiet.ac.in/departments/cse-aiml/faculty/n-jaya-sri"
+    email: ""
+    photo: "/assets/images/n-jaya-sri.jpg"
   - name: "Harshvardhan Uppaluru"
     role: ""
     url: "https://uhvardhan.github.io"
     email: ""
     photo: "/assets/images/harshvardhan-uppaluru.jpg"
-  - name: "N. Jaya Sri"
-    role: ""
-    url: "https://www.vnrvjiet.ac.in/departments/cse-aiml/faculty/n-jaya-sri"
-    email: ""
-    photo: "/assets/images/avatar-njs.svg"   # initials badge; swap for a photo
 
 teaching_assistants: []
