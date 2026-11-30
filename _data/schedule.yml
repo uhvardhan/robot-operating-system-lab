@@ -1,0 +1,135 @@
+# One entry per week of the semester; each week is one row on the Schedule page.
+# The weeks are the IV Semester's: Week 1 starts on Dec 7, 2026.
+#
+#   week        — the Week column.
+#   dates       — the Date column, one per line. For now each week shows its
+#                 span. Once the timetable is out, list each batch's date
+#                 instead, for example ["Dec 8 (Batch 1)", "Dec 10 (Batch 2)"].
+#                 [] prints an em dash.
+#   experiment  — the Experiment column, printed as written. "" prints an em
+#                 dash. For two lines in one cell, such as one per batch, put
+#                 <br> between them.
+#   files       — the Files column: instructions, code, data. A list of
+#                 {name, url}, printed one per line. [] prints an em dash.
+#   resources   — the Additional Resources column, the same way.
+#
+# A url starting with "/" resolves against the site, so a file you put in
+# assets/files/ is "/assets/files/<file name>". Write a space in a file name as
+# %20 and an & as %26. An external link (https://…) is used as written.
+#
+# To add an experiment, fill in its week like this:
+#
+#   - week: 2
+#     dates: ["Dec 14–20, 2026"]
+#     experiment: "Experiment 1: Workspace Setup and Turtlesim"
+#     files:
+#       - name: "Instructions"
+#         url: "/assets/files/Experiment%201%20-%20Workspace%20Setup%20and%20Turtlesim.pdf"
+#       - name: "Code"
+#         url: "/assets/files/experiment_1.py"
+#     resources: []
+#
+# Entries copied from the Sensors and Actuators Lab site work unchanged: its
+# `session` fills Experiment, and its `notes` and `scripts` fill Files.
+
+- week: 1
+  dates: ["Dec 7–13, 2026"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 2
+  dates: ["Dec 14–20, 2026"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 3
+  dates: ["Dec 21–27, 2026"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 4
+  dates: ["Dec 28, 2026–Jan 3, 2027"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 5
+  dates: ["Jan 4–10, 2027"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 6
+  dates: ["Jan 11–17, 2027"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 7
+  dates: ["Jan 18–24, 2027"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 8
+  dates: ["Jan 25–31, 2027"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 9
+  dates: ["Feb 1–7, 2027"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 10
+  dates: ["Feb 8–14, 2027"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 11
+  dates: ["Feb 15–21, 2027"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 12
+  dates: ["Feb 22–28, 2027"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 13
+  dates: ["Mar 1–7, 2027"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 14
+  dates: ["Mar 8–14, 2027"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 15
+  dates: ["Mar 15–21, 2027"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 16
+  dates: ["Mar 22–28, 2027"]
+  experiment: ""
+  files: []
+  resources: []
+
+- week: 17
+  dates: ["Mar 29–Apr 3, 2027"]
+  experiment: ""
+  files: []
+  resources: []

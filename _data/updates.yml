@@ -1,0 +1,6 @@
+# Newest first. `date` is free text — it is printed exactly as written.
+
+- date: "November 30"
+  body: >-
+    Welcome to Robot Operating System Laboratory (25PC2RA203). The course website is
+    now live.

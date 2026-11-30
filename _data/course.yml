@@ -1,0 +1,60 @@
+# Everything the site says about the course lives here. Edit this file, not the pages.
+# Lines marked PLACEHOLDER are waiting for the real details.
+
+code: "25PC2RA203"
+title: "Robot Operating System Laboratory"
+programme: "B.Tech. — Computer Science and Engineering (Robotics & Artificial Intelligence)"
+semester: "IV Semester"
+regulation: "R25"
+academic_year: "2026–27"
+
+# Hours per week. The home page lists only the non-zero ones, so the same
+# layout works for a theory course (lecture, tutorial) and a lab (practical).
+teaching_scheme:
+  lecture: 0
+  tutorial: 0
+  practical: 2
+  credits: 1
+
+# One line per batch, printed as written, for example
+#   - "Batch 1 - Monday - 10:00 AM to 12:00 PM"
+timings:
+  - "To be announced"   # PLACEHOLDER
+venue: "To be announced"   # PLACEHOLDER
+
+# Each component is a row in the Assessment table; the total is added up for you.
+# Labels are the expansions printed in the R25 syllabus legend.
+evaluation:
+  - key: "D-D"
+    label: "Day to Day Evaluation"
+    marks: 10
+  - key: "PE"
+    label: "Practical Examination"
+    marks: 10
+  - key: "LR"
+    label: "Lab Record"
+    marks: 10
+  - key: "CP"
+    label: "Course Project"
+    marks: 10
+  - key: "SEE"
+    label: "Semester End Examination"
+    marks: 60
+
+prerequisites: ""   # not in the syllabus; the row is hidden while this is blank
+
+# `role` renders under the name only when it is non-empty. With more than one
+# name, the home page heading reads "Instructors".
+instructors:
+  - name: "Harshvardhan Uppaluru"
+    role: ""
+    url: "https://uhvardhan.github.io"
+    email: ""
+    photo: "/assets/images/harshvardhan-uppaluru.jpg"
+  - name: "N. Jaya Sri"
+    role: ""
+    url: "https://www.vnrvjiet.ac.in/departments/cse-aiml/faculty/n-jaya-sri"
+    email: ""
+    photo: "/assets/images/avatar-njs.svg"   # initials badge; swap for a photo
+
+teaching_assistants: []
