@@ -19,8 +19,9 @@ teaching_scheme:
 # One line per batch, printed as written, for example
 #   - "Batch 1 - Monday - 10:00 AM to 12:00 PM"
 timings:
-  - "To be announced"   # PLACEHOLDER
-venue: "To be announced"   # PLACEHOLDER
+  - "Tuesday: 1:40 PM - 3:40 PM"
+  - "Friday: 10:00 AM - 12:00 PM"
+venue: "E-233"
 
 # Each component is a row in the Assessment table; the total is added up for you.
 # Labels are the expansions printed in the R25 syllabus legend.

@@ -33,103 +33,103 @@
 # `session` fills Experiment, and its `notes` and `scripts` fill Files.
 
 - week: 1
-  dates: ["Dec 7–13, 2026"]
+  dates: ["Dec 8, 2026", "Dec 11, 2026"]
   experiment: ""
   files: []
   resources: []
 
 - week: 2
-  dates: ["Dec 14–20, 2026"]
+  dates: ["Dec 15, 2026", "Dec 18, 2026"]
   experiment: ""
   files: []
   resources: []
 
 - week: 3
-  dates: ["Dec 21–27, 2026"]
+  dates: ["Dec 22, 2026", "Dec 25, 2026"]
   experiment: ""
   files: []
   resources: []
 
 - week: 4
-  dates: ["Dec 28, 2026–Jan 3, 2027"]
+  dates: ["Dec 29, 2026", "Jan 1, 2027"]
   experiment: ""
   files: []
   resources: []
 
 - week: 5
-  dates: ["Jan 4–10, 2027"]
+  dates: ["Jan 5, 2027", "Jan 8, 2027"]
   experiment: ""
   files: []
   resources: []
 
 - week: 6
-  dates: ["Jan 11–17, 2027"]
+  dates: ["Jan 12, 2027", "Jan 15, 2027"]
   experiment: ""
   files: []
   resources: []
 
 - week: 7
-  dates: ["Jan 18–24, 2027"]
+  dates: ["Jan 19, 2027", "Jan 22, 2027"]
   experiment: ""
   files: []
   resources: []
 
 - week: 8
-  dates: ["Jan 25–31, 2027"]
+  dates: ["Jan 26, 2027", "Jan 29, 2027"]
   experiment: ""
   files: []
   resources: []
 
 - week: 9
-  dates: ["Feb 1–7, 2027"]
+  dates: ["Feb 2, 2027", "Feb 5, 2027"]
   experiment: ""
   files: []
   resources: []
 
 - week: 10
-  dates: ["Feb 8–14, 2027"]
+  dates: ["Feb 9, 2027", "Feb 12, 2027"]
   experiment: ""
   files: []
   resources: []
 
 - week: 11
-  dates: ["Feb 15–21, 2027"]
+  dates: ["Feb 16, 2027", "Feb 19, 2027"]
   experiment: ""
   files: []
   resources: []
 
 - week: 12
-  dates: ["Feb 22–28, 2027"]
+  dates: ["Feb 23, 2027", "Feb 26, 2027"]
   experiment: ""
   files: []
   resources: []
 
 - week: 13
-  dates: ["Mar 1–7, 2027"]
+  dates: ["Mar 2, 2027", "Mar 5, 2027"]
   experiment: ""
   files: []
   resources: []
 
 - week: 14
-  dates: ["Mar 8–14, 2027"]
+  dates: ["Mar 9, 2027", "Mar 12, 2027"]
   experiment: ""
   files: []
   resources: []
 
 - week: 15
-  dates: ["Mar 15–21, 2027"]
+  dates: ["Mar 16, 2027", "Mar 19, 2027"]
   experiment: ""
   files: []
   resources: []
 
 - week: 16
-  dates: ["Mar 22–28, 2027"]
+  dates: ["Mar 23, 2027", "Mar 26, 2027"]
   experiment: ""
   files: []
   resources: []
 
 - week: 17
-  dates: ["Mar 29–Apr 3, 2027"]
+  dates: ["Mar 30, 2027", "Apr 2, 2027"]
   experiment: ""
   files: []
   resources: []
