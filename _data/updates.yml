@@ -1,5 +1,10 @@
 # Newest first. `date` is free text — it is printed exactly as written.
 
+- date: "December 8"
+  body: >-
+    The Introduction slides and Experiment 0 (the Ubuntu 24.04 and ROS 2 Jazzy
+    installation guide) are on the [Schedule](/schedule/) page, under Week 1.
+
 - date: "November 30"
   body: >-
     Welcome to Robot Operating System Laboratory (25PC2RA203). The course website is
